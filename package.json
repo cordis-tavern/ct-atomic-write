@@ -1,0 +1,40 @@
+{
+  "name": "@cordis-tavern/ct-atomic-write",
+  "description": "Atomic file replacement: exclusive-create random-suffix temp + rename carrying the caller-stated permissions (writeFileAtomic)",
+  "version": "0.3.0-rc.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cordis-tavern/ct-atomic-write.git"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src",
+    "ORIGIN.md"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@cordis-tavern/ct-cordis": "4.2.1",
+    "@cordis-tavern/ct-error": "0.3.0-rc.4"
+  },
+  "devDependencies": {
+    "@cordis-tavern/ct-cordis": "4.2.1",
+    "@cordis-tavern/ct-error": "0.3.0-rc.4"
+  }
+}
